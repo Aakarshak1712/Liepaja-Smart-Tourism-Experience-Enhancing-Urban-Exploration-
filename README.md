@@ -1,0 +1,2 @@
+# Liepaja-Smart-Tourism-Experience-Enhancing-Urban-Exploration-
+BalticTrail is a full-stack tourism platform designed for visitors to Liepāja. It helps tourists explore attractions, earn points via location-based QR scans, view recommendations, chat with the local housing community, and manage bookings. The platform includes a dedicated admin panel for user management, analytics, and property listings
